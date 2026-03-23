@@ -1,13 +1,10 @@
-
-
-
 import java.util.Scanner;
 
 public class dadosCliente {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String nome = "Arthur";
-        String tipoConta = "Corrente";
+        String tipoConta = "Corrente";git
         double saldo = 2500;
         int opcao = 0;
 
@@ -37,7 +34,7 @@ public class dadosCliente {
                 System.out.println("Qual valor que deseja transferir?");
                 double valor = sc.nextDouble();
                 if (valor > saldo) {
-                    System.out.println("Saldo insuficiente");
+                    System.out.println("Saldo insuficiente!");
                 } else {
                     saldo -= valor;
                     System.out.println("Saldo atualizado com sucesso!");
